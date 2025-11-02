@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caesar Cipher Tool</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <main class="container">
+    <h1>Caesar Cipher Tool</h1>
+    <p>Encrypt or decrypt your messages with ease.</p>
+
+    <div class="form-group">
+        <label for="text-input">Enter Text:</label>
+        <textarea id="text-input" rows="8" placeholder="Type your message here..."></textarea>
+    </div>
+
+    <div class="controls-group">
+        <div class="form-group">
+            <label for="shift-key">Shift Key (1-25):</label>
+            <input type="number" id="shift-key" value="3" min="1" max="25">
+        </div>
+
+        <div class="form-group mode-select">
+            <input type="radio" id="mode-encrypt" name="mode" value="encrypt" checked>
+            <label for="mode-encrypt">Encrypt</label>
+            
+            <input type="radio" id="mode-decrypt" name="mode" value="decrypt">
+            <label for="mode-decrypt">Decrypt</label>
+        </div>
+    </div>
+
+    <div class="button-bar">
+        <button id="swap-button" title="Swap Input & Output">
+            &#x21C5; </button>
+        <button id="clear-button" title="Clear All Text">
+            &#x2715; </button>
+    </div>
+
+    <button id="process-button">Process Text</button>
+    
+    <button id="brute-force-button" class="secondary-button">
+        Brute Force (Decrypt Unknown Text)
+    </button>
+
+    <div class="form-group">
+        <div class="label-bar">
+            <label for="output-display">Result:</label>
+            <button id="copy-button" title="Copy to clipboard">Copy</button>
+        </div>
+        <pre id="output-display" placeholder="Your result will appear here..."></pre>
+    </div>
+
+</main>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
